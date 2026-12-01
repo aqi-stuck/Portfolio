@@ -1,6 +1,5 @@
 import { motion } from "framer-motion";
 import { ArrowRight, Mail, MapPin, Phone, Linkedin, Download, Terminal, Cpu, Brain, ChartBar, Globe, Database, Code2 } from "lucide-react";
-import profilePic from "@assets/WhatsApp_Image_2025-01-14_at_10.59.53_AM_(1)_1796147193079.jpeg";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
@@ -141,7 +140,7 @@ export default function Home() {
             >
               <div className="aspect-square rounded-2xl overflow-hidden bg-muted relative z-10">
                  <img 
-                   src={profilePic} 
+                   src="/profile-photo.jpeg"
                    alt="Syed Aqdas Munir" 
                    className="w-full h-full object-cover object-top"
                  />
