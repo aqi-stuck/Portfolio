@@ -1,6 +1,6 @@
 import { motion } from "framer-motion";
 import { ArrowRight, Mail, MapPin, Phone, Linkedin, Download, Terminal, Cpu, Brain, ChartBar, Globe, Database, Code2 } from "lucide-react";
-import profilePic from "@assets/WhatsApp_Image_2025-01-14_at_10.59.53_AM_1778138847559.jpeg";
+import profilePic from "@assets/WhatsApp_Image_2025-01-14_at_10.59.53_AM_(1)_1796147193079.jpeg";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
