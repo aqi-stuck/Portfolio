@@ -157,10 +157,10 @@ export default function Home() {
               transition={{ duration: 0.6 }}
             >
               <h3 className="text-2xl font-display font-bold mb-4">
-                Second Year AI Undergrad at <span className="text-primary">PAF-IAST</span>
+                Third Year AI Undergrad at <span className="text-primary">PAF-IAST</span>
               </h3>
               <p className="text-muted-foreground leading-relaxed mb-4">
-                AI undergraduate (2nd year) passionate about building AI-based solutions using Retrieval-Augmented Generation (RAG), MLOps, LLMOps, graph pathfinding, neural networks, NLP, and orbital mechanics simulations. Skilled in production-ready LLM pipelines, Docker containerization, CI/CD for AI, model monitoring, Solidity DeFi bots, real-time visualizations, and automation tools.
+                AI undergraduate (3rd year) passionate about building AI-based solutions using Retrieval-Augmented Generation (RAG), MLOps, LLMOps, graph pathfinding, neural networks, NLP, and orbital mechanics simulations. Skilled in production-ready LLM pipelines, Docker containerization, CI/CD for AI, model monitoring, Solidity DeFi bots, real-time visualizations, and automation tools.
               </p>
               <p className="text-muted-foreground leading-relaxed mb-4">
                 Proficient in Python and Solidity, and familiar with Java and C++. Experienced with MLflow, GitHub Actions, vector databases (Qdrant), FastAPI, and smart contract development. My focus is MLOps/LLMOps + systems integration — RAG pipelines, on-chain automation, and model deployment — while remaining open to exploring other avenues for growth.
